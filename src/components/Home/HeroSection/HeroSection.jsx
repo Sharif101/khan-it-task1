@@ -222,11 +222,11 @@ export default function HeroSection() {
                       />
                     </div>
 
-                    <div className="flex gap-1 mb-1">
+                    <div className="flex gap-1 my-4">
                       {[...Array(5)].map((_, i) => (
                         <Star
                           key={i}
-                          className="w-3 h-3 sm:w-3.5 sm:h-3.5 fill-yellow-400 text-yellow-400"
+                          className="w-3 h-3 sm:w-3.5 sm:h-3.5 fill-[#F45925] text-[#F45925]"
                         />
                       ))}
                     </div>
